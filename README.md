@@ -185,8 +185,6 @@ CDEV/
 ## Créditos y Licencia
 
 ### Equipo de Desarrollo
-(Completar con información del equipo)
-
 **Integrantes**:
 - Joaquin H. - [GitHub: Joaquin-H](https://github.com/Joaquin-H)
 - Avalent Ledesma - [GitHub: AvalentLedesma](https://github.com/AvalentLedesma)
@@ -228,7 +226,6 @@ Se concede permiso, libre de cargos, a cualquier persona que obtenga una copia d
 - Se debe incluir esta nota de licencia en todas las copias
 - Las modificaciones deben ser claramente indicadas
 
-
 ---
 
 ## 🌟 Demo en Vivo
@@ -236,5 +233,4 @@ Se concede permiso, libre de cargos, a cualquier persona que obtenga una copia d
 🎮 **[Jugar ahora](https://joaquin-h.github.io/cdev-cordoba-familia/)**
 
 ---
-
 
