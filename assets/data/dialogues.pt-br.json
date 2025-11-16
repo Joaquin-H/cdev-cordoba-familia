@@ -1,0 +1,12 @@
+{
+  "lm_0": [
+    [
+      { "speaker": "Pai", "model": "assets/models/padre.glb", "text": "Que ar fresco no centro de Córdoba. Faz anos que não caminho por aqui com esse propósito de reviver o passado.", "side": "left" },
+      { "speaker": "Filho", "model": "assets/models/hijo.glb", "text": "E qual é o propósito, pai? Procurar os fantasmas da sua juventude?", "side": "right" },
+      { "speaker": "Pai", "model": "assets/models/padre.glb", "text": "Convidar essas lembranças para caminhar com a gente. Quero te mostrar os lugares que me formaram.", "side": "left" },
+      { "speaker": "Filho", "model": "assets/models/hijo.glb", "text": "Bom plano. Por onde começamos?", "side": "right" },
+      { "speaker": "Pai", "model": "assets/models/padre.glb", "text": "Pelo coração da Docta. Mas antes, deixa eu respirar este momento. É como voltar para casa e sentir que ela está perto.", "side": "left" }
+    ]
+  ],
+  "_nota": "Tradução de exemplo apenas para lm_0. Adicione lm_1..lm_9 conforme necessário."
+}

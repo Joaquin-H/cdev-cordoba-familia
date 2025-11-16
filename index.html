@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cordoba en Familia</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:;base64,=">
+</head>
+<body>
+  <div id="ui-overlays">
+    <img id="titulo-img" src="assets/textures/ui/titulo.png" alt="Título" />
+    <div id="startMenu">
+      <div style="display:flex; gap:10px; justify-content:center; margin-top:10px;">
+        <button id="btnStartGame" data-i18n="start_start">Comenzar</button>
+        <button id="btnOptions" data-i18n="start_options">Opciones</button>
+      </div>
+    </div>
+
+    <div id="optionsMenu" class="hidden">
+      <h3 data-i18n="options_title">Opciones</h3>
+      <div style="display:flex; flex-direction:column; gap:8px; min-width:260px;">
+        <div>
+          <div style="margin-bottom:6px;" data-i18n="options_language">Idioma</div>
+          <div id="langCards" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+            <div class="preview-card" data-lang="es" style="text-align:center;cursor:pointer; padding:10px 12px; min-width: 110px;">
+              <img src="assets/textures/ui/arg.svg" alt="Español" width="48" height="48" onerror="this.style.display='none'" />
+              <div>Español</div>
+            </div>
+            <div class="preview-card" data-lang="en" style="text-align:center;cursor:pointer; padding:10px 12px; min-width: 110px;">
+              <img src="assets/textures/ui/usa.svg" alt="English" width="48" height="48" onerror="this.style.display='none'" />
+              <div>English</div>
+            </div>
+            <div class="preview-card" data-lang="pt-br" style="text-align:center;cursor:pointer; padding:10px 12px; min-width: 110px;">
+              <img src="assets/textures/ui/br.svg" alt="Português (Brasil)" width="48" height="48" onerror="this.style.display='none'" />
+              <div>Português (Brasil)</div>
+            </div>
+          </div>
+        </div>
+        <label style="display:flex; align-items:center; gap:8px;">
+          <input type="checkbox" id="opt-sound" /> <span data-i18n="options_sound_enabled">Sonido activado</span>
+        </label>
+        <label style="display:flex; align-items:center; gap:8px;">
+          <span data-i18n="options_music_volume">Volumen Música</span>
+          <input type="range" id="opt-music-volume" min="0" max="100" step="1" value="40" />
+        </label>
+        <label style="display:flex; align-items:center; gap:8px;">
+          <span data-i18n="options_sfx_volume">Volumen SFX</span>
+          <input type="range" id="opt-sfx-volume" min="0" max="100" step="1" value="40" />
+        </label>
+        <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:6px;">
+          <button id="btnOptionsBack" data-i18n="options_back">Volver</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="menu" class="hidden">
+      <h2 data-i18n="title_main">Cordoba en Familia</h2>
+
+      <div id="stepLang" style="margin-bottom:12px;">
+        <div style="margin-bottom:8px; font-weight:600;" data-i18n="step_lang_title">Seleccionar Idioma</div>
+        <div id="langCardsMain" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+          <div class="preview-card" data-lang="es" style="text-align:center;cursor:pointer; padding:16px 20px; min-width: 150px;">
+            <img src="assets/textures/ui/arg.svg" alt="Español" width="56" height="56" onerror="this.style.display='none'" />
+            <div>Español</div>
+          </div>
+          <div class="preview-card" data-lang="en" style="text-align:center;cursor:pointer; padding:16px 20px; min-width: 150px;">
+            <img src="assets/textures/ui/usa.svg" alt="English" width="56" height="56" onerror="this.style.display='none'" />
+            <div>English</div>
+          </div>
+          <div class="preview-card" data-lang="pt-br" style="text-align:center;cursor:pointer; padding:16px 20px; min-width: 150px;">
+            <img src="assets/textures/ui/br.svg" alt="Português (Brasil)" width="56" height="56" onerror="this.style.display='none'" />
+            <div>Português (Brasil)</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px;">
+          <button id="nextToCityFromLangBtn" data-i18n="next" disabled>Siguiente</button>
+        </div>
+      </div>
+  <div id="step1" class="hidden" style="margin-bottom:12px;">
+        <div style="margin-bottom:20px;" data-i18n="step1_title">Seleccionar Protagonista</div>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <div class="preview-card" data-char="padre" style="text-align:center;cursor:pointer;">
+            <canvas class="preview-canvas" id="preview-char-padre" width="240" height="160"></canvas>
+            <div data-i18n="char_padre">Padre</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px;">
+          <button id="nextToPetsBtn" data-i18n="next" disabled>Siguiente</button>
+        </div>
+      </div>
+
+      <div id="step2" class="hidden" style="margin-bottom:12px;">
+        <div style="margin-bottom:20px;" data-i18n="step2_title">Seleccionar Mascota</div>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <div class="preview-card" data-pet="perro" style="text-align:center;cursor:pointer;">
+            <img class="preview-canvas" src="assets/textures/ui/imagen-perro.png" alt="Perro" style="width:240px;height:160px;object-fit:cover;">
+            <div data-i18n="pet_perro">Perro</div>
+          </div>
+          <div class="preview-card" data-pet="gato" style="text-align:center;cursor:pointer;">
+            <img class="preview-canvas" src="assets/textures/ui/imagen-gato.png" alt="Gato" style="width:240px;height:160px;object-fit:cover;">
+            <div data-i18n="pet_gato">Gato</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px;">
+          <button id="backToCharsBtn" data-i18n="back">Volver</button>
+          <button id="playBtn" data-i18n="play" disabled>Jugar!</button>
+        </div>
+      </div>
+    </div>
+  <div id="end" class="hidden">
+      <h3 data-i18n="end_title">Fin</h3>
+      <button id="restartBtn" data-i18n="end_restart">Reiniciar</button>
+      <button id="restartBtn2" data-i18n="end_exit">Salir</button>
+    </div>
+  </div>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.156.0/build/three.module.js",
+      "three/examples/jsm/": "https://unpkg.com/three@0.156.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

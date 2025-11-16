@@ -1,0 +1,33 @@
+{
+  "name": "Cordoba Capital",
+  "lighting": "morning",
+  "buildingTextures": [
+    "assets/textures/buildings/Textura_edificio_1.jpg",
+    "assets/textures/buildings/Textura_edificio_2.jpg",
+    "assets/textures/buildings/Textura_edificio_3.jpg",
+    "assets/textures/buildings/Textura_edificio_4.jpg"
+  ],
+  "cols": 10,
+  "rows": 8,
+  "blockSize": 12,
+  "altBlockSize": 18,
+  "streetWidth": 5,
+  "padding": 1,
+  "buildingsPerCell": [3, 4],
+  "pattern": "checker",
+  "addEntryRoad": true,
+  "entrySide": "south",
+  "entryLength": 180,
+  "addPerimeterRoads": true,
+  "perimeterWallMargin": 3.0,
+  "landmarksCount": 0,
+  "autoReserveLandmarkCells":  false,
+  "landmarkMinSeparationCells": 2,
+  "landmarkMinFromCenterCells": 1,
+  "landmarkMaxFromCenterCells": 5,
+  "cellPlacements": [
+    { "i": 6, "j": 7, "template": "gltf", "props": { "url": "assets/models/modelo-PatioOlmos.glb", "id": "poi_entrada_1", "name": "Patio Olmos", "targetSizeMultiplier": 1.00, "color": 14121016, "interaction": true,"dialogueKey": "lm_1", "borderColor": 16763955, "y": 0.05, "rotationY": -1.5708, "spanCols": 2, "spanRows": 1, "fitTo": "width", "fitWithinCell": true, "fixColliderToCell": true, "markerOffset": { "x": 37.74, "z": 78.97 } } },
+      { "i": 6, "j": 1, "template": "gltf", "props": { "url": "assets/models/modelo-IglesiaJesuita.glb", "id": "poi_entrada_2", "name": "Iglesia Jesuita", "interaction": true, "dialogueKey": "lm_3","color": 15109160, "y": 0.05, "rotationY": -1.5708, "targetSizeMultiplier": 1.38, "fixColliderToCell": true, "colliderScale": 0.55, "markerOffset": { "x": 29.59, "z": -39.91 } } },
+    { "i": 2, "j": 0, "template": "gltf", "props": { "url": "assets/models/modelo-BuenPastor.glb", "id": "poi_entrada_3", "name": "Buen Pastor", "interaction": true, "dialogueKey": "lm_2","color": 14121016, "y": 0.05, "rotationY": -1.5708, "targetSizeMultiplier": 1.00, "spanCols": 2, "spanRows": 1, "fitTo": "width", "fitWithinCell": true, "fixColliderToCell": true, "colliderScale": 0.55, "markerOffset": { "x": -39.56, "z": -63.47 } } }
+  ]
+}

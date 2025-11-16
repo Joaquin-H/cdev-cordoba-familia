@@ -1,0 +1,26 @@
+{
+  "name": "Valle de Punilla",
+  "lighting": "night",
+  "cols": 4,
+  "rows": 6,
+  "blockSize": 10,
+  "altBlockSize": 16,
+  "streetWidth": 5,
+  "padding": 1,
+  "buildingsPerCell": [3, 4],
+  "pattern": "cols",
+  "addRoundabout": false,
+  "addEntryRoad": true,
+  "entrySide": "north",
+  "entryLength": 200,
+  "addPerimeterRoads": true,
+  "perimeterWallMargin": 3.5,
+  "landmarksCount": 0,
+  "autoReserveLandmarkCells": false,
+  "landmarkMinSeparationCells": 2,
+  "landmarkMinFromCenterCells": 1,
+  "landmarkMaxFromCenterCells": 7,
+  "cellPlacements": [
+  { "i": 2, "j": 0, "template": "gltf", "props": { "url": "assets/models/modelo-HotelEdenVP.glb", "id": "pu_poi_1", "name": "Hotel Eden", "interaction": true,"dialogueKey": "lm_8", "borderColor": 16763955, "y": 0.05, "targetSizeMultiplier": 1.56, "rotationY": -1.5708, "markerOffset": { "x": 7.25, "z": -39.35 } } }
+  ]
+}

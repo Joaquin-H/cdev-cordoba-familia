@@ -1,0 +1,6 @@
+{
+  "cellPlacements": [
+    { "i": 4, "j": 6, "template": "gltf", "props": { "url": "assets/models/fountain.glb", "targetSize": 6, "rotationY": 1.57 } },
+    { "i": 7, "j": 2, "template": "gltf", "props": { "url": "assets/models/statue.glb", "targetSize": 5, "y": 0.0 } }
+  ]
+}

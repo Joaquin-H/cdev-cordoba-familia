@@ -1,0 +1,564 @@
+{
+  "lm_0": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Qué aire fresco en el centro de Córdoba. Hace años que no caminaba por estas calles con este propósito de revivir el pasado.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Y cuál es el propósito, papá? ¿Buscar los fantasmas de tu juventud?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Más bien, invitar a esos recuerdos a caminar con nosotros. Quiero mostrarte los lugares que me hicieron quien soy.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Me parece un excelente plan. ¿Empezamos por dónde?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Por el corazón de la Docta. Pero antes, permíteme respirar este momento. Es como volver a casa y sentir que ella está cerca.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_1": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Mira este gigante de vidrio y ladrillo, el Patio Olmos. Antes era solo un colegio, ¿sabías?",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Sí, un colegio con una arquitectura imponente. ¿Cuál es tu mejor recuerdo de acá?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Mi recuerdo más vívido es de una noche de verano. Había una protesta estudiantil y yo estaba con tu madre. Corrimos de la policía.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Una protesta? ¡No me contaste esa! ¿Terminaron en la comisaría?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "No, terminamos escondidos en una galería de al lado, muertos de risa y cubiertos de pintura. Tu madre decía que éramos 'revolucionarios del amor'.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Ella siempre buscando la aventura, incluso en el caos.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Así era. Me enseñó a no tomarme la vida tan en serio, incluso frente a un gigante como este.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_2": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "El Paseo del Buen Pastor. Solía ser una cárcel, y mira ahora: todo arte, cultura y esas fuentes danzantes.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Es muy bonito y moderno. La gente se sienta en el muro a tomar mates. Es el 'living' de Córdoba.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Yo hice fila aquí una vez, por más de una hora, solo para comprarle entradas a tu madre para una obra de teatro experimental.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Y valió la pena la espera, la obra era buena?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "La obra estuvo bien. Pero lo mejor fue después, en la fuente. Me retó a cruzarla sin mojarme. Fallé estrepitosamente.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Apuesto a que ella se rió a carcajadas. Era su estilo.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Sí. En este lugar, cada chorro de agua me recuerda su risa. La vida es mejor cuando te animas a mojarte un poco, ¿no crees?",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_3": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "La Manzana Jesuita. Mira la Iglesia de la Compañía de Jesús. Más de 400 años de historia ahí. Es como un portal al pasado.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Es impresionante, papá. Se siente una paz que no tiene el resto de la ciudad.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Tu madre amaba este lugar. No por la religión, sino por su arquitectura barroca. Decía que las paredes guardaban miles de secretos.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Tiene sentido. ¿Alguna anécdota personal acá?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Un día, estábamos discutiendo sobre algo trivial. Entramos aquí en silencio. La majestad del lugar nos hizo sentir tan pequeños que paramos la discusión.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Un lugar inesperado para una tregua.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Nos dimos la mano en el banco de atrás y prometimos no dejar que las tonterías arruinaran lo nuestro. Fue nuestra reconciliación más silenciosa.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_4": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Llegamos a Carlos Paz. El Cerro de la Cruz. ¡Uf, esa subida es un clásico! Pero la vista vale el esfuerzo, siempre.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Sí, es agotadora, pero increíble. ¿Qué hacíais aquí arriba?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Cuando éramos novios, vinimos. En lugar de subir por el camino normal, tu madre dijo que debíamos 'tomar la ruta menos transitada'.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Me suena a que se perdieron y tuvieron que escalar piedras.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "(Ríe) Casi. Llegamos a la cima justo cuando el sol se ponía, exhaustos. Parecía que el mundo era solo para nosotros dos.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Qué momento... La adrenalina y el romanticismo de las sierras.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "En la cruz, juré que haría todo por su felicidad. Los lugares altos te hacen sentir grande y humilde al mismo tiempo. Nunca olvidé ese juramento.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_5": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "El famoso Reloj Cucú. ¿Escuchás el sonido? Siempre me saca una sonrisa, no importa cuántas veces lo oiga.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¡Es icónico! ¿Vos venías de niño a verlo salir?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Sí, pero el recuerdo que más quiero es de cuando vinimos con tu madre. Estaba ansiosa por tu llegada, le daba miedo.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Ansiosa por mí?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Nos sentamos en el banco de enfrente y, justo cuando salió el pajarito, ella se echó a reír con la inocencia de una niña. Toda la ansiedad se fue.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Solo un pajarito de madera podía calmar a mamá.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Le dije que, como el cucú, la vida tiene sus horarios. Y que en nuestro horario, vos ibas a llegar justo a tiempo. Ese pajarito siempre me recuerda la tranquilidad.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_6": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "El Teatro Luxor, el templo de las comedias de verano. ¡Cuántas risas encerradas aquí! Parece un ovni gigante.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Es enorme y moderno. ¿Viste alguna obra memorable aquí?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Vi una revista musical hace unos veinte años. Estábamos sentados en la última fila, no teníamos plata para más que esas entradas.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Y se veía algo desde tan lejos?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Se veía poco, honestamente. Pero tu madre se puso a inventar diálogos y bailes alternativos para los personajes. ¡Estaba inspiradísima!",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Jajaja, eso suena mucho a ella. ¡Armando su propio show!",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Nos reímos tanto que la gente de adelante se giraba molesta. Fue mejor que la obra original. Siempre encontrábamos la diversión en lo simple.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_7": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Bienvenidos a Capilla del Monte, y mira, el Cerro Uritorco. El lugar con más leyendas de ovnis y energía cósmica de toda Argentina.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Hay una energía diferente acá, lo admito. ¿Te encontraste con algún extraterrestre?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "No, pero subí dos veces. Una con tu madre. Ella estaba fascinada con la idea de los 'puntos energéticos' y lo místico.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Y pasó algo que no tenga explicación racional?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Al llegar a la cima, ella sacó una carta que había escrito para 'el Universo'. La leyó en voz alta, hablando de sus sueños para el futuro.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Qué decía la carta? ¿Contaba sobre mí?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Algo sobre tener una familia y un jardín lleno de flores. Y sobre tener un hijo que siempre estuviera orgulloso de su historia. Lo estoy logrando, ¿verdad?",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_8": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "El Gran Hotel Edén en La Falda. Un ícono de la aristocracia, y ahora, casi una reliquia. Impone, ¿cierto?",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Sí, parece de una película antigua. Tanta historia y tanto misterio a su alrededor.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+  
+  "poi_entrada_1": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Mira este gigante de vidrio y ladrillo, el Patio Olmos. Antes era solo un colegio, ¿sabías?", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Sí, un colegio con una arquitectura imponente. ¿Cuál es tu mejor recuerdo de acá?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Mi recuerdo más vívido es de una noche de verano. Había una protesta estudiantil y yo estaba con tu madre. Corrimos de la policía.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Una protesta? ¡No me contaste esa! ¿Terminaron en la comisaría?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "No, terminamos escondidos en una galería de al lado, muertos de risa y cubiertos de pintura. Tu madre decía que éramos 'revolucionarios del amor'.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Ella siempre buscando la aventura, incluso en el caos.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Así era. Me enseñó a no tomarme la vida tan en serio, incluso frente a un gigante como este.", "side": "left" }
+    ]
+  ],
+  "poi_entrada_2": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "El Paseo del Buen Pastor. Solía ser una cárcel, y mira ahora: todo arte, cultura y esas fuentes danzantes.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Es muy bonito y moderno. La gente se sienta en el muro a tomar mates. Es el 'living' de Córdoba.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Yo hice fila aquí una vez, por más de una hora, solo para comprarle entradas a tu madre para una obra de teatro experimental.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Y valió la pena la espera, la obra era buena?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "La obra estuvo bien. Pero lo mejor fue después, en la fuente. Me retó a cruzarla sin mojarme. Fallé estrepitosamente.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Apuesto a que ella se rió a carcajadas. Era su estilo.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Sí. En este lugar, cada chorro de agua me recuerda su risa. La vida es mejor cuando te animas a mojarte un poco, ¿no crees?", "side": "left" }
+    ]
+  ],
+  "poi_entrada_3": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "La Manzana Jesuita. Mira la Iglesia de la Compañía de Jesús. Más de 400 años de historia ahí. Es como un portal al pasado.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Es impresionante, papá. Se siente una paz que no tiene el resto de la ciudad.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Tu madre amaba este lugar. No por la religión, sino por su arquitectura barroca. Decía que las paredes guardaban miles de secretos.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Tiene sentido. ¿Alguna anécdota personal acá?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Un día, estábamos discutiendo sobre algo trivial. Entramos aquí en silencio. La majestad del lugar nos hizo sentir tan pequeños que paramos la discusión.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Un lugar inesperado para una tregua.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Nos dimos la mano en el banco de atrás y prometimos no dejar que las tonterías arruinaran lo nuestro. Fue nuestra reconciliación más silenciosa.", "side": "left" }
+    ]
+  ],
+  
+  
+  "cp_poi_1": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Llegamos a Carlos Paz. El Cerro de la Cruz. ¡Uf, esa subida es un clásico! Pero la vista vale el esfuerzo, siempre.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Sí, es agotadora, pero increíble. ¿Qué hacíais aquí arriba?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Cuando éramos novios, vinimos. En lugar de subir por el camino normal, tu madre dijo que debíamos 'tomar la ruta menos transitada'.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Me suena a que se perdieron y tuvieron que escalar piedras.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "(Ríe) Casi. Llegamos a la cima justo cuando el sol se ponía, exhaustos. Parecía que el mundo era solo para nosotros dos.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Qué momento... La adrenalina y el romanticismo de las sierras.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "En la cruz, juré que haría todo por su felicidad. Los lugares altos te hacen sentir grande y humilde al mismo tiempo. Nunca olvidé ese juramento.", "side": "left" }
+    ]
+  ],
+  "cp_poi_2": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "El famoso Reloj Cucú. ¿Escuchás el sonido? Siempre me saca una sonrisa, no importa cuántas veces lo oiga.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¡Es icónico! ¿Vos venías de niño a verlo salir?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Sí, pero el recuerdo que más quiero es de cuando vinimos con tu madre. Estaba ansiosa por tu llegada, le daba miedo.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Ansiosa por mí?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Nos sentamos en el banco de enfrente y, justo cuando salió el pajarito, ella se echó a reír con la inocencia de una niña. Toda la ansiedad se fue.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Solo un pajarito de madera podía calmar a mamá.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Le dije que, como el cucú, la vida tiene sus horarios. Y que en nuestro horario, vos ibas a llegar justo a tiempo. Ese pajarito siempre me recuerda la tranquilidad.", "side": "left" }
+    ]
+  ],
+  "cp_poi_3": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "El Teatro Luxor, el templo de las comedias de verano. ¡Cuántas risas encerradas aquí! Parece un ovni gigante.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Es enorme y moderno. ¿Viste alguna obra memorable aquí?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Vi una revista musical hace unos veinte años. Estábamos sentados en la última fila, no teníamos plata para más que esas entradas.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Y se veía algo desde tan lejos?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Se veía poco, honestamente. Pero tu madre se puso a inventar diálogos y bailes alternativos para los personajes. ¡Estaba inspiradísima!",
+        "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Jajaja, eso suena mucho a ella. ¡Armando su propio show!", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Nos reímos tanto que la gente de adelante se giraba molesta. Fue mejor que la obra original. Siempre encontrábamos la diversión en lo simple.", "side": "left" }
+    ]
+  ],
+  
+  
+  "pu_poi_1": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Bienvenidos a Capilla del Monte, y mira, el Cerro Uritorco. El lugar con más leyendas de ovnis y energía cósmica de toda Argentina.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Hay una energía diferente acá, lo admito. ¿Te encontraste con algún extraterrestre?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "No, pero subí dos veces. Una con tu madre. Ella estaba fascinada con la idea de los 'puntos energéticos' y lo místico.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Y pasó algo que no tenga explicación racional?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Al llegar a la cima, ella sacó una carta que había escrito para 'el Universo'. La leyó en voz alta, hablando de sus sueños para el futuro.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Qué decía la carta? ¿Contaba sobre mí?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Algo sobre tener una familia y un jardín lleno de flores. Y sobre tener un hijo que siempre estuviera orgulloso de su historia. Lo estoy logrando, ¿verdad?", "side": "left" }
+    ]
+  ],
+  "pu_poi_2": [
+    [
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "El Gran Hotel Edén en La Falda. Un ícono de la aristocracia, y ahora, casi una reliquia. Impone, ¿cierto?", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "Sí, parece de una película antigua. Tanta historia y tanto misterio a su alrededor.", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Solía estar abandonado y, en una de nuestras escapadas, tu madre me obligó a entrar a investigar. Quería ver los salones de baile.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¿Se metieron sin permiso? ¡Papá, eras un bandido!", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "Saltamos una pared trasera una noche de luna llena. Ella decía sentir la 'presencia' de los huéspedes famosos que se quedaron aquí.", "side": "left" },
+      { "speaker": "Hijo", "model": "assets/models/hijo.glb", "text": "¡Qué aventura! ¿Y viste algún fantasma?", "side": "right" },
+      { "speaker": "Padre", "model": "assets/models/padre.glb", "text": "No. Pero el miedo me hizo abrazarla más fuerte que nunca. En el salón principal, me susurró que algún día tendríamos una casa tan grande, llena de risas. Pero el Edén nos enseñó que la risa es la única riqueza.", "side": "left" }
+    ]
+  ],
+        "model": "assets/models/padre.glb",
+        "text": "Solía estar abandonado y, en una de nuestras escapadas, tu madre me obligó a entrar a investigar. Quería ver los salones de baile.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¿Se metieron sin permiso? ¡Papá, eras un bandido!",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Saltamos una pared trasera una noche de luna llena. Ella decía sentir la 'presencia' de los huéspedes famosos que se quedaron aquí.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "¡Qué aventura! ¿Y viste algún fantasma?",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "No. Pero el miedo me hizo abrazarla más fuerte que nunca. En el salón principal, me susurró que algún día tendríamos una casa tan grande, llena de risas. Pero el Edén nos enseñó que la risa es la única riqueza.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_9": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Y con esto, terminamos nuestro recorrido. Diez momentos, y más de veinte años de recuerdos compartidos, aquí, en el corazón de Argentina.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Ha sido el mejor viaje, papá. Nunca me imaginé que cada lugar tendría una historia tan personal.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Las ciudades son más que edificios. Son mapas de nuestra vida, hijo. Y ahora, tienes mi mapa.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Entiendo por qué mamá amaba tanto estas anécdotas. Siento que ella caminó con nosotros en cada sitio.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Siempre lo hace. Ahora tienes que prometerme algo, mi campeón.",
+        "side": "left"
+      },
+      {
+        "speaker": "Hijo",
+        "model": "assets/models/hijo.glb",
+        "text": "Lo que sea, decime.",
+        "side": "right"
+      },
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "No dejes que estos recuerdos se queden solo en un juego. Vívelos, cuéntalos, y crea tus propias historias en estos rincones. Eres el nuevo custodio de la memoria familiar.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_10": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Segundo destino de nuestro viaje, Carlos Paz.",
+        "side": "left"
+      }
+    ]
+  ],
+  "lm_11": [
+    [
+      {
+        "speaker": "Padre",
+        "model": "assets/models/padre.glb",
+        "text": "Llegamos a nuestro destino final en el viaje, Punilla.",
+        "side": "left"
+      }
+    ]
+  ]
+}

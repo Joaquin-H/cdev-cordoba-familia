@@ -1,0 +1,6 @@
+{
+  "cellPlacements": [
+    { "i": 3, "j": 3, "template": "fountain_plaza" },
+    { "i": 5, "j": 5, "template": "special_place", "props": { "id": "plaza_central" } }
+  ]
+}

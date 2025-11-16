@@ -1,0 +1,28 @@
+{
+  "name": "Villa Carlos Paz",
+  "lighting": "dusk",
+  "cols": 7,
+  "rows": 9,
+  "blockSize": 11,
+  "altBlockSize": 18,
+  "streetWidth": 5,
+  "padding": 1,
+  "buildingsPerCell": [3, 4],
+  "pattern": "rows",
+  "addRoundabout": false,
+  "addEntryRoad": true,
+  "entrySide": "west",
+  "entryLength": 160,
+  "addPerimeterRoads": true,
+  "perimeterWallMargin": 3.0,
+  "landmarksCount": 0,
+  "autoReserveLandmarkCells": false,
+  "landmarkMinSeparationCells": 2,
+  "landmarkMinFromCenterCells": 1,
+  "landmarkMaxFromCenterCells": 6,
+  "cellPlacements": [
+  { "i": 4, "j": 6, "template": "gltf", "props": { "url": "assets/models/modelo-RelojCucuVCP.glb", "id": "cp_poi_1", "name": "Reloj Cucú", "dialogueKey": "lm_5","interaction": true, "borderColor": 16763955, "y": 0.05, "rotationY": 0, "targetSizeMultiplier": 0.5, "markerOffset": { "x": 25.97, "z": 37.80 } } },
+  { "i": 0, "j": 3, "template": "gltf", "props": { "url": "assets/models/modelo-TeatroLuxorVCP.glb", "id": "cp_poi_2", "name": "Teatro Luxor", "dialogueKey": "lm_6","interaction": true, "borderColor": 16763955, "y": 0.05, "targetSizeMultiplier": 0.855, "markerOffset": { "x": -51.86, "z": -19.41 } } },
+  { "i": 6, "j": 8, "template": "gltf", "props": { "url": "assets/models/modelo-CerroDeLaCruzVCP.glb", "id": "cp_poi_3", "name": "Cerro de la Cruz", "dialogueKey": "lm_4","interaction": true, "borderColor": 16763955, "y": 0.05, "targetSizeMultiplier": 0.95, "markerOffset": { "x": 50.29, "z": 76.57 } } }
+  ]
+}
