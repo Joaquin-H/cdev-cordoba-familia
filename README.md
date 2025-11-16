@@ -46,7 +46,7 @@ Aplicar un proceso creativo sistematizado y documentado para diseñar y desarrol
 ![Gameplay](assets/screenshots/gameplay.png)
 
 ### Interacción con POIs
-![Interacción POI](assets/screenshots/poi-interaction.png)
+![Interacción POI](assets/screenshots/poi.png)
 
 ## Características Principales
 
