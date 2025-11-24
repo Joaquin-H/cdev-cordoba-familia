@@ -3,14 +3,13 @@
 ## Tabla de Contenido
 1. [Información General](#información-general)
 2. [Objetivo](#objetivo)
-3. [Capturas de Pantalla](#-capturas-de-pantalla)
-4. [Tecnologías](#tecnologías)
-5. [Características Principales](#características-principales)
-6. [Estructura de Carpetas](#estructura-de-carpetas)
-7. [Cómo Ejecutar](#cómo-ejecutar)
-8. [Controles del Juego](#controles-del-juego)
-9. [Créditos y Licencia](#créditos-y-licencia)
-10. [Demo en Vivo](#-demo-en-vivo)
+3. [Tecnologías](#tecnologías)
+4. [Características Principales](#características-principales)
+5. [Estructura de Carpetas](#estructura-de-carpetas)
+6. [Cómo Ejecutar](#cómo-ejecutar)
+7. [Controles del Juego](#controles-del-juego)
+8. [Créditos y Licencia](#créditos-y-licencia)
+9. [Demo en Vivo](#-demo-en-vivo)
 
 ---
 
@@ -33,20 +32,6 @@ Aplicar un proceso creativo sistematizado y documentado para diseñar y desarrol
 - Presente un entorno virtual original y coherente con temática turística familiar
 - Implemente elementos técnicos de calidad: renderizado 3D, interactividad, optimización de escenas y rendimiento
 - Ofrezca una experiencia inmersiva con soporte multiidioma y elementos de gamificación
-
-## 📸 Capturas de Pantalla
-
-### Menú Principal
-![Menú Principal](assets/screenshots/menu.png)
-
-### Selección de Idioma
-![Selección de Idioma](assets/screenshots/idioma.png)
-
-### Gameplay - Exploración
-![Gameplay](assets/screenshots/gameplay.png)
-
-### Interacción con POIs
-![Interacción POI](assets/screenshots/poi.png)
 
 ## Características Principales
 
